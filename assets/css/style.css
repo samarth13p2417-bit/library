@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:#1f2937}
+a{text-decoration:none;color:inherit}
+.navbar{background:#5b2c11;color:white;padding:14px 7%;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:24px;font-weight:700}
+.nav a{margin-left:16px;color:white}
+.hero{min-height:430px;background:linear-gradient(rgba(49,28,12,.78),rgba(49,28,12,.78)),url('../images/hero.svg') center/cover;display:flex;align-items:center;padding:45px 7%;color:white}
+.hero h1{font-size:46px;margin:0 0 12px}
+.hero p{font-size:18px;max-width:720px;line-height:1.6}
+.btn{display:inline-block;background:#d97706;color:white;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin:3px}
+.btn.secondary{background:#5b2c11}
+.container{width:86%;margin:28px auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.card{background:white;border-radius:14px;padding:20px;box-shadow:0 8px 25px rgba(15,23,42,.08)}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.form{max-width:780px;margin:30px auto;background:white;padding:25px;border-radius:14px;box-shadow:0 8px 25px rgba(15,23,42,.08)}
+input,select,textarea{width:100%;padding:11px;margin:8px 0 15px;border:1px solid #cbd5e1;border-radius:8px}
+textarea{min-height:100px}
+label{font-weight:700}
+.alert{padding:12px;border-radius:8px;margin:12px 0}
+.success{background:#dcfce7;color:#166534}.error{background:#fee2e2;color:#991b1b}
+.table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden}
+.table th,.table td{padding:12px;border-bottom:1px solid #e5e7eb;text-align:left}
+.table th{background:#5b2c11;color:white}
+.sidebar{position:fixed;left:0;top:0;width:245px;height:100vh;background:#3b1d0b;color:white;padding:22px}
+.sidebar a{display:block;padding:12px;border-radius:8px;margin:6px 0;color:white}
+.sidebar a:hover{background:#74431f}
+.main{margin-left:265px;padding:24px}
+.stat{background:linear-gradient(135deg,#5b2c11,#d97706);color:white}
+.badge{padding:5px 9px;border-radius:20px;font-size:12px;background:#ffedd5;color:#9a3412}
+.footer{text-align:center;padding:20px;background:#5b2c11;color:white;margin-top:40px}
+.available{color:#15803d;font-weight:700}.issued{color:#b91c1c;font-weight:700}
+@media(max-width:800px){.sidebar{position:relative;width:100%;height:auto}.main{margin-left:0}.navbar{flex-direction:column}.nav{margin-top:12px}.hero h1{font-size:34px}}
+
+
+/* Pro upgrade */
+.kpi{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}.kpi .card{flex:1;min-width:180px}.muted{color:#64748b}.actions{display:flex;gap:8px;flex-wrap:wrap}.pill{display:inline-block;padding:6px 10px;border-radius:20px;background:#e0f2fe;color:#075985;font-weight:700;font-size:12px}.danger{background:#dc2626!important}.successbtn{background:#16a34a!important}.warning{background:#f59e0b!important}.toolbar{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.toolbar>*{flex:1;min-width:180px}.mini-img{width:72px;height:54px;object-fit:cover;border-radius:8px}.print-box{background:#fff;padding:28px;border-radius:14px;box-shadow:0 8px 25px rgba(15,23,42,.08)}@media print{.navbar,.sidebar,.btn,.footer,.no-print{display:none!important}.main{margin:0}.print-box{box-shadow:none}.container{width:100%}}

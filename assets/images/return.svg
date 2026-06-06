@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550">
+<rect width="100%" height="100%" fill="#f59e0b"/>
+<circle cx="730" cy="120" r="85" fill="rgba(255,255,255,.25)"/>
+<rect x="80" y="320" width="740" height="130" rx="22" fill="rgba(255,255,255,.22)"/>
+<text x="80" y="270" font-size="62" font-family="Arial" fill="white" font-weight="700">Return Books</text>
+<text x="105" y="385" font-size="32" font-family="Arial" fill="white">Library Management System</text>
+</svg>
